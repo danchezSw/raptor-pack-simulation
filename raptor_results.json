@@ -1,0 +1,461 @@
+{
+ "solo": [
+  {
+   "speed_ms": 8.0,
+   "caught_s": 22.8,
+   "you_ran_m": 116.0
+  },
+  {
+   "speed_ms": 11.0,
+   "caught_s": 11.9,
+   "you_ran_m": 62.0
+  },
+  {
+   "speed_ms": 14.0,
+   "caught_s": 7.5,
+   "you_ran_m": 33.0
+  }
+ ],
+ "runs": [
+  {
+   "speed_ms": 8.0,
+   "strategy": "straight",
+   "raptors": 1,
+   "team": false,
+   "turn_deg_s": 120.0,
+   "survival_pct": 91.5,
+   "survival_pct_p10_p90": [
+    89.0,
+    94.0
+   ],
+   "you_survival_pct": 95.5,
+   "tagged_mean": 8.5,
+   "tagged_per_raptor": 8.5,
+   "median_time_to_tag_s": 72.5,
+   "survival_by_top_speed": {
+    "0-5 m/s": 87.3,
+    "5-6 m/s": 90.4,
+    "6-7 m/s": 93.0,
+    "7-99 m/s": 95.0
+   }
+  },
+  {
+   "speed_ms": 11.0,
+   "strategy": "straight",
+   "raptors": 1,
+   "team": false,
+   "turn_deg_s": 120.0,
+   "survival_pct": 89.3,
+   "survival_pct_p10_p90": [
+    86.0,
+    92.0
+   ],
+   "you_survival_pct": 91.5,
+   "tagged_mean": 10.7,
+   "tagged_per_raptor": 10.7,
+   "median_time_to_tag_s": 60.6,
+   "survival_by_top_speed": {
+    "0-5 m/s": 85.7,
+    "5-6 m/s": 87.7,
+    "6-7 m/s": 90.8,
+    "7-99 m/s": 93.0
+   }
+  },
+  {
+   "speed_ms": 14.0,
+   "strategy": "straight",
+   "raptors": 1,
+   "team": false,
+   "turn_deg_s": 120.0,
+   "survival_pct": 87.9,
+   "survival_pct_p10_p90": [
+    85.0,
+    91.0
+   ],
+   "you_survival_pct": 90.5,
+   "tagged_mean": 12.1,
+   "tagged_per_raptor": 12.1,
+   "median_time_to_tag_s": 54.9,
+   "survival_by_top_speed": {
+    "0-5 m/s": 84.5,
+    "5-6 m/s": 86.2,
+    "6-7 m/s": 89.2,
+    "7-99 m/s": 92.5
+   }
+  },
+  {
+   "speed_ms": 11.0,
+   "strategy": "straight",
+   "raptors": 3,
+   "team": false,
+   "turn_deg_s": 120.0,
+   "survival_pct": 68.5,
+   "survival_pct_p10_p90": [
+    58.0,
+    78.0
+   ],
+   "you_survival_pct": 71.5,
+   "tagged_mean": 31.5,
+   "tagged_per_raptor": 10.5,
+   "median_time_to_tag_s": 63.1,
+   "survival_by_top_speed": {
+    "0-5 m/s": 61.6,
+    "5-6 m/s": 65.3,
+    "6-7 m/s": 71.2,
+    "7-99 m/s": 76.8
+   }
+  },
+  {
+   "speed_ms": 11.0,
+   "strategy": "straight",
+   "raptors": 3,
+   "team": true,
+   "turn_deg_s": 120.0,
+   "survival_pct": 64.9,
+   "survival_pct_p10_p90": [
+    58.0,
+    72.0
+   ],
+   "you_survival_pct": 61.3,
+   "tagged_mean": 35.1,
+   "tagged_per_raptor": 11.7,
+   "median_time_to_tag_s": 65.5,
+   "survival_by_top_speed": {
+    "0-5 m/s": 57.7,
+    "5-6 m/s": 62.1,
+    "6-7 m/s": 67.3,
+    "7-99 m/s": 73.8
+   }
+  },
+  {
+   "speed_ms": 11.0,
+   "strategy": "straight",
+   "raptors": 6,
+   "team": false,
+   "turn_deg_s": 120.0,
+   "survival_pct": 49.5,
+   "survival_pct_p10_p90": [
+    33.9,
+    65.0
+   ],
+   "you_survival_pct": 46.8,
+   "tagged_mean": 50.5,
+   "tagged_per_raptor": 8.4,
+   "median_time_to_tag_s": 58.2,
+   "survival_by_top_speed": {
+    "0-5 m/s": 42.8,
+    "5-6 m/s": 46.9,
+    "6-7 m/s": 51.5,
+    "7-99 m/s": 58.3
+   }
+  },
+  {
+   "speed_ms": 11.0,
+   "strategy": "straight",
+   "raptors": 6,
+   "team": true,
+   "turn_deg_s": 120.0,
+   "survival_pct": 36.3,
+   "survival_pct_p10_p90": [
+    25.0,
+    48.0
+   ],
+   "you_survival_pct": 30.2,
+   "tagged_mean": 63.7,
+   "tagged_per_raptor": 10.6,
+   "median_time_to_tag_s": 62.1,
+   "survival_by_top_speed": {
+    "0-5 m/s": 29.7,
+    "5-6 m/s": 34.0,
+    "6-7 m/s": 37.6,
+    "7-99 m/s": 45.9
+   }
+  },
+  {
+   "speed_ms": 11.0,
+   "strategy": "freeze",
+   "raptors": 3,
+   "team": false,
+   "turn_deg_s": 120.0,
+   "survival_pct": 2.4,
+   "survival_pct_p10_p90": [
+    0.0,
+    8.0
+   ],
+   "you_survival_pct": 0.0,
+   "tagged_mean": 97.6,
+   "tagged_per_raptor": 32.5,
+   "median_time_to_tag_s": 97.9,
+   "survival_by_top_speed": {
+    "0-5 m/s": 2.6,
+    "5-6 m/s": 2.2,
+    "6-7 m/s": 2.5,
+    "7-99 m/s": 2.5
+   }
+  },
+  {
+   "speed_ms": 11.0,
+   "strategy": "zigzag",
+   "raptors": 3,
+   "team": false,
+   "turn_deg_s": 120.0,
+   "survival_pct": 67.9,
+   "survival_pct_p10_p90": [
+    57.0,
+    77.0
+   ],
+   "you_survival_pct": 71.8,
+   "tagged_mean": 32.1,
+   "tagged_per_raptor": 10.7,
+   "median_time_to_tag_s": 62.5,
+   "survival_by_top_speed": {
+    "0-5 m/s": 60.9,
+    "5-6 m/s": 65.3,
+    "6-7 m/s": 70.3,
+    "7-99 m/s": 76.0
+   }
+  },
+  {
+   "speed_ms": 11.0,
+   "strategy": "door",
+   "raptors": 3,
+   "team": false,
+   "turn_deg_s": 120.0,
+   "survival_pct": 95.8,
+   "survival_pct_p10_p90": [
+    94.0,
+    97.0
+   ],
+   "you_survival_pct": 99.5,
+   "tagged_mean": 4.2,
+   "tagged_per_raptor": 1.4,
+   "median_time_to_tag_s": 4.2,
+   "survival_by_top_speed": {
+    "0-5 m/s": 93.3,
+    "5-6 m/s": 95.5,
+    "6-7 m/s": 96.5,
+    "7-99 m/s": 97.3
+   }
+  },
+  {
+   "speed_ms": 11.0,
+   "strategy": "door_open",
+   "raptors": 3,
+   "team": false,
+   "turn_deg_s": 120.0,
+   "survival_pct": 4.6,
+   "survival_pct_p10_p90": [
+    0.0,
+    11.0
+   ],
+   "you_survival_pct": 0.0,
+   "tagged_mean": 95.4,
+   "tagged_per_raptor": 31.8,
+   "median_time_to_tag_s": 101.1,
+   "survival_by_top_speed": {
+    "0-5 m/s": 5.1,
+    "5-6 m/s": 4.5,
+    "6-7 m/s": 4.4,
+    "7-99 m/s": 5.0
+   }
+  },
+  {
+   "speed_ms": 8.0,
+   "strategy": "door",
+   "raptors": 3,
+   "team": false,
+   "turn_deg_s": 120.0,
+   "survival_pct": 96.6,
+   "survival_pct_p10_p90": [
+    95.0,
+    98.0
+   ],
+   "you_survival_pct": 99.8,
+   "tagged_mean": 3.4,
+   "tagged_per_raptor": 1.1,
+   "median_time_to_tag_s": 5.2,
+   "survival_by_top_speed": {
+    "0-5 m/s": 94.8,
+    "5-6 m/s": 96.4,
+    "6-7 m/s": 97.1,
+    "7-99 m/s": 98.0
+   }
+  },
+  {
+   "speed_ms": 8.0,
+   "strategy": "freeze",
+   "raptors": 3,
+   "team": false,
+   "turn_deg_s": 120.0,
+   "survival_pct": 2.8,
+   "survival_pct_p10_p90": [
+    0.0,
+    8.0
+   ],
+   "you_survival_pct": 0.2,
+   "tagged_mean": 97.2,
+   "tagged_per_raptor": 32.4,
+   "median_time_to_tag_s": 111.2,
+   "survival_by_top_speed": {
+    "0-5 m/s": 3.2,
+    "5-6 m/s": 2.7,
+    "6-7 m/s": 2.8,
+    "7-99 m/s": 2.9
+   }
+  },
+  {
+   "speed_ms": 14.0,
+   "strategy": "door",
+   "raptors": 3,
+   "team": false,
+   "turn_deg_s": 120.0,
+   "survival_pct": 95.2,
+   "survival_pct_p10_p90": [
+    94.0,
+    97.0
+   ],
+   "you_survival_pct": 100.0,
+   "tagged_mean": 4.8,
+   "tagged_per_raptor": 1.6,
+   "median_time_to_tag_s": 4.0,
+   "survival_by_top_speed": {
+    "0-5 m/s": 92.3,
+    "5-6 m/s": 94.8,
+    "6-7 m/s": 96.0,
+    "7-99 m/s": 97.0
+   }
+  },
+  {
+   "speed_ms": 14.0,
+   "strategy": "freeze",
+   "raptors": 3,
+   "team": false,
+   "turn_deg_s": 120.0,
+   "survival_pct": 2.4,
+   "survival_pct_p10_p90": [
+    0.0,
+    8.0
+   ],
+   "you_survival_pct": 0.0,
+   "tagged_mean": 97.6,
+   "tagged_per_raptor": 32.5,
+   "median_time_to_tag_s": 89.8,
+   "survival_by_top_speed": {
+    "0-5 m/s": 2.3,
+    "5-6 m/s": 2.3,
+    "6-7 m/s": 2.5,
+    "7-99 m/s": 2.5
+   }
+  },
+  {
+   "speed_ms": 11.0,
+   "strategy": "straight",
+   "raptors": 3,
+   "team": false,
+   "turn_deg_s": 60.0,
+   "survival_pct": 68.4,
+   "survival_pct_p10_p90": [
+    59.0,
+    78.0
+   ],
+   "you_survival_pct": 69.2,
+   "tagged_mean": 31.6,
+   "tagged_per_raptor": 10.5,
+   "median_time_to_tag_s": 63.0,
+   "survival_by_top_speed": {
+    "0-5 m/s": 61.6,
+    "5-6 m/s": 65.3,
+    "6-7 m/s": 70.6,
+    "7-99 m/s": 77.8
+   }
+  },
+  {
+   "speed_ms": 11.0,
+   "strategy": "zigzag",
+   "raptors": 3,
+   "team": false,
+   "turn_deg_s": 60.0,
+   "survival_pct": 70.0,
+   "survival_pct_p10_p90": [
+    61.0,
+    79.0
+   ],
+   "you_survival_pct": 66.2,
+   "tagged_mean": 30.0,
+   "tagged_per_raptor": 10.0,
+   "median_time_to_tag_s": 70.0,
+   "survival_by_top_speed": {
+    "0-5 m/s": 60.7,
+    "5-6 m/s": 67.0,
+    "6-7 m/s": 72.8,
+    "7-99 m/s": 80.2
+   }
+  },
+  {
+   "speed_ms": 11.0,
+   "strategy": "door",
+   "raptors": 6,
+   "team": true,
+   "turn_deg_s": 120.0,
+   "survival_pct": 93.0,
+   "survival_pct_p10_p90": [
+    91.0,
+    95.0
+   ],
+   "you_survival_pct": 97.8,
+   "tagged_mean": 7.0,
+   "tagged_per_raptor": 1.2,
+   "median_time_to_tag_s": 4.2,
+   "survival_by_top_speed": {
+    "0-5 m/s": 90.7,
+    "5-6 m/s": 92.4,
+    "6-7 m/s": 93.8,
+    "7-99 m/s": 95.2
+   }
+  },
+  {
+   "speed_ms": 11.0,
+   "strategy": "door_open",
+   "raptors": 6,
+   "team": true,
+   "turn_deg_s": 120.0,
+   "survival_pct": 0.1,
+   "survival_pct_p10_p90": [
+    0.0,
+    0.0
+   ],
+   "you_survival_pct": 0.0,
+   "tagged_mean": 99.9,
+   "tagged_per_raptor": 16.6,
+   "median_time_to_tag_s": 54.8,
+   "survival_by_top_speed": {
+    "0-5 m/s": 0.2,
+    "5-6 m/s": 0.1,
+    "6-7 m/s": 0.1,
+    "7-99 m/s": 0.1
+   }
+  },
+  {
+   "speed_ms": 11.0,
+   "strategy": "freeze",
+   "raptors": 6,
+   "team": true,
+   "turn_deg_s": 120.0,
+   "survival_pct": 0.0,
+   "survival_pct_p10_p90": [
+    0.0,
+    0.0
+   ],
+   "you_survival_pct": 0.0,
+   "tagged_mean": 100.0,
+   "tagged_per_raptor": 16.7,
+   "median_time_to_tag_s": 51.2,
+   "survival_by_top_speed": {
+    "0-5 m/s": 0.0,
+    "5-6 m/s": 0.0,
+    "6-7 m/s": 0.1,
+    "7-99 m/s": 0.0
+   }
+  }
+ ]
+}
